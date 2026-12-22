@@ -32,34 +32,34 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-18 by Bank of Canada — 24 rates. Updated 2026-12-18.</summary>
+<summary>Table as text: published 2026-12-21 by Bank of Canada — 24 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | CAD | indicative | 0.9331 |
-| BRL | CAD | indicative | 0.2544 |
-| CHF | CAD | indicative | 1.6607 |
-| CNY | CAD | indicative | 0.2152 |
-| EUR | CAD | indicative | 1.5415 |
-| GBP | CAD | indicative | 1.8441 |
-| HKD | CAD | indicative | 0.1841 |
+| AUD | CAD | indicative | 0.9337 |
+| BRL | CAD | indicative | 0.2538 |
+| CHF | CAD | indicative | 1.6617 |
+| CNY | CAD | indicative | 0.2146 |
+| EUR | CAD | indicative | 1.5405 |
+| GBP | CAD | indicative | 1.8395 |
+| HKD | CAD | indicative | 0.1838 |
 | IDR | CAD | indicative | 0.000078 |
-| INR | CAD | indicative | 0.01563 |
-| JPY | CAD | indicative | 0.00892 |
-| KRW | CAD | indicative | 0.001074 |
-| MXN | CAD | indicative | 0.07182 |
-| MYR | CAD | indicative | 0.3446 |
+| INR | CAD | indicative | 0.01558 |
+| JPY | CAD | indicative | 0.0089 |
+| KRW | CAD | indicative | 0.001079 |
+| MXN | CAD | indicative | 0.07213 |
+| MYR | CAD | indicative | 0.3438 |
 | NOK | CAD | indicative | 0.1445 |
-| NZD | CAD | indicative | 0.7728 |
-| PEN | CAD | indicative | 0.4152 |
-| PLN | CAD | indicative | 0.3477 |
-| SEK | CAD | indicative | 0.1369 |
-| SGD | CAD | indicative | 1.1077 |
-| THB | CAD | indicative | 0.04214 |
+| NZD | CAD | indicative | 0.7724 |
+| PEN | CAD | indicative | 0.4141 |
+| PLN | CAD | indicative | 0.3481 |
+| SEK | CAD | indicative | 0.137 |
+| SGD | CAD | indicative | 1.1061 |
+| THB | CAD | indicative | 0.04213 |
 | TRY | CAD | indicative | 0.028 |
-| TWD | CAD | indicative | 0.04358 |
-| USD | CAD | indicative | 1.4426 |
-| ZAR | CAD | indicative | 0.08123 |
+| TWD | CAD | indicative | 0.04356 |
+| USD | CAD | indicative | 1.4394 |
+| ZAR | CAD | indicative | 0.0812 |
 
 </details>
 
