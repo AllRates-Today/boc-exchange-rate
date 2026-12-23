@@ -32,34 +32,34 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-22 by Bank of Canada — 24 rates. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-23 by Bank of Canada — 24 rates. Updated 2026-12-23.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | CAD | indicative | 0.9328 |
-| BRL | CAD | indicative | 0.2534 |
+| AUD | CAD | indicative | 0.9338 |
+| BRL | CAD | indicative | 0.2543 |
 | CHF | CAD | indicative | 1.6597 |
-| CNY | CAD | indicative | 0.2139 |
-| EUR | CAD | indicative | 1.5354 |
-| GBP | CAD | indicative | 1.8354 |
-| HKD | CAD | indicative | 0.1832 |
+| CNY | CAD | indicative | 0.2144 |
+| EUR | CAD | indicative | 1.5344 |
+| GBP | CAD | indicative | 1.8326 |
+| HKD | CAD | indicative | 0.1835 |
 | IDR | CAD | indicative | 0.000078 |
-| INR | CAD | indicative | 0.01547 |
+| INR | CAD | indicative | 0.01548 |
 | JPY | CAD | indicative | 0.00888 |
-| KRW | CAD | indicative | 0.001073 |
-| MXN | CAD | indicative | 0.07188 |
-| MYR | CAD | indicative | 0.3436 |
-| NOK | CAD | indicative | 0.1445 |
-| NZD | CAD | indicative | 0.7728 |
-| PEN | CAD | indicative | 0.4114 |
-| PLN | CAD | indicative | 0.3459 |
-| SEK | CAD | indicative | 0.1365 |
-| SGD | CAD | indicative | 1.1031 |
-| THB | CAD | indicative | 0.04212 |
+| KRW | CAD | indicative | 0.001074 |
+| MXN | CAD | indicative | 0.07218 |
+| MYR | CAD | indicative | 0.3448 |
+| NOK | CAD | indicative | 0.1443 |
+| NZD | CAD | indicative | 0.7721 |
+| PEN | CAD | indicative | 0.4117 |
+| PLN | CAD | indicative | 0.3463 |
+| SEK | CAD | indicative | 0.1367 |
+| SGD | CAD | indicative | 1.1045 |
+| THB | CAD | indicative | 0.0422 |
 | TRY | CAD | indicative | 0.0279 |
-| TWD | CAD | indicative | 0.04332 |
-| USD | CAD | indicative | 1.4347 |
-| ZAR | CAD | indicative | 0.08049 |
+| TWD | CAD | indicative | 0.04347 |
+| USD | CAD | indicative | 1.4377 |
+| ZAR | CAD | indicative | 0.08078 |
 
 </details>
 
