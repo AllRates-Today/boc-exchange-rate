@@ -32,34 +32,34 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-30 by Bank of Canada — 24 rates. Updated 2026-12-31.</summary>
+<summary>Table as text: published 2026-12-31 by Bank of Canada — 24 rates. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | CAD | indicative | 0.9341 |
-| BRL | CAD | indicative | 0.2529 |
-| CHF | CAD | indicative | 1.6617 |
+| AUD | CAD | indicative | 0.9362 |
+| BRL | CAD | indicative | 0.2525 |
+| CHF | CAD | indicative | 1.6562 |
 | CNY | CAD | indicative | 0.2165 |
-| EUR | CAD | indicative | 1.5299 |
-| GBP | CAD | indicative | 1.8337 |
+| EUR | CAD | indicative | 1.5261 |
+| GBP | CAD | indicative | 1.8327 |
 | HKD | CAD | indicative | 0.184 |
 | IDR | CAD | indicative | 0.000078 |
-| INR | CAD | indicative | 0.0154 |
-| JPY | CAD | indicative | 0.00888 |
-| KRW | CAD | indicative | 0.001081 |
-| MXN | CAD | indicative | 0.07213 |
-| MYR | CAD | indicative | 0.3462 |
-| NOK | CAD | indicative | 0.1441 |
-| NZD | CAD | indicative | 0.7724 |
-| PEN | CAD | indicative | 0.412 |
-| PLN | CAD | indicative | 0.3444 |
-| SEK | CAD | indicative | 0.1363 |
+| INR | CAD | indicative | 0.01543 |
+| JPY | CAD | indicative | 0.00887 |
+| KRW | CAD | indicative | 0.001086 |
+| MXN | CAD | indicative | 0.0721 |
+| MYR | CAD | indicative | 0.3453 |
+| NOK | CAD | indicative | 0.144 |
+| NZD | CAD | indicative | 0.7704 |
+| PEN | CAD | indicative | 0.4124 |
+| PLN | CAD | indicative | 0.3438 |
+| SEK | CAD | indicative | 0.1358 |
 | SGD | CAD | indicative | 1.1078 |
-| THB | CAD | indicative | 0.04244 |
-| TRY | CAD | indicative | 0.0279 |
-| TWD | CAD | indicative | 0.04362 |
-| USD | CAD | indicative | 1.4426 |
-| ZAR | CAD | indicative | 0.08029 |
+| THB | CAD | indicative | 0.04238 |
+| TRY | CAD | indicative | 0.0278 |
+| TWD | CAD | indicative | 0.04359 |
+| USD | CAD | indicative | 1.4434 |
+| ZAR | CAD | indicative | 0.08002 |
 
 </details>
 
